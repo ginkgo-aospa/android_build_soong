@@ -61,6 +61,14 @@ kernel_headers {
     visibility: ["//visibility:public"],
 }
 
+kernel_headers {
+    name: "qti_kernel_headers",
+    vendor_available: true,
+    recovery_available: true,
+    min_sdk_version: "apex_inherit",
+    visibility: ["//visibility:public"],
+}
+
 cc_genrule {
     name: "host_bionic_linker_asm",
     host_supported: true,
